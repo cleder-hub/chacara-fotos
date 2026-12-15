@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#5c4033" />
+  <meta name="description" content="Estância Cachoeirinha - Um refúgio no campo para sua família e amigos. Agende sua estadia!" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Estância Cachoeirinha" />
+  <meta property="og:description" content="Venha conhecer nosso espaço! Playground, pesca esportiva e muito mais." />
+  <meta property="og:image" content="https://seusite.com/fotos/capa.jpg" />
+  <meta property="og:type" content="website" />
+  
+  <title>Estância Cachoeirinha - Galeria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay">
+      <h1>Estância Cachoeirinha</h1>
+      <p>Um refúgio no campo para sua família e amigos</p>
+      <div class="hero-botoes">
+        <a href="#galeria" class="btn-hero">Ver fotos ↓</a>
+        <a href="https://wa.me/5564992569876?text=Olá!%20Quero%20saber%20sobre%20a%20Estância%20Cachoeirinha" class="btn-hero btn-whats-hero" target="_blank" rel="noopener">Agendar 💬</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section class="sobre">
+    <h2>Sobre o espaço</h2>
+    <p>
+      Um lugar perfeito para relaxar, comemorar e aproveitar a natureza. 
+      Contamos com ampla estrutura para sua família e amigos.
+    </p>
+    <div class="info-cards">
+      <div class="card"><span>🛝</span><p>Playground Infantil</p></div>
+      <div class="card"><span>🎣</span><p>Pesca Esportiva</p></div>
+      <div class="card"><span>⛺</span><p>Área de Camping</p></div>
+      <div class="card"><span>🏊</span><p>Piscina</p></div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="galeria">
+    <h2>Galeria de fotos</h2>
+    <div class="grid-fotos" id="gridFotos">
+      <!-- As imagens serão carregadas via JS -->
+    </div>
+  </section>
+
+  <!-- ACOMODAÇÕES -->
+  <section class="secao-dupla">
+    <div class="coluna">
+      <h2>Acomodações</h2>
+      <ul class="lista-simples">
+        <li><strong>Quarto 1:</strong> Duas camas de casal, TV e Ar-condicionado.</li>
+        <li><strong>Quarto 2:</strong> Uma cama de casal, duas de solteiro, TV e Ar-condicionado.</li>
+        <li><strong>Sala:</strong> Uma cama de casal.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DISPONÍVEL / ESTRUTURA -->
+  <section class="secao-dupla bg-escuro">
+    <div class="coluna">
+      <h2>O que está disponível</h2>
+      <div class="lista-grid">
+        <span>🔥 Churrasqueira a lenha</span>
+        <span>🔥 Churrasqueira a carvão</span>
+        <span>🍳 Fogão 5 bocas</span>
+        <span>🍲 Fogão caipira</span>
+        <span>🧊 Geladeira duplex</span>
+        <span>🧊 Freezer</span>
+        <span>🎱 Mesa de sinuca</span>
+        <span>🏊 Piscina</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE LEVAR -->
+  <section class="secao-dupla">
+    <div class="coluna">
+      <h2>O que levar</h2>
+      <div class="lista-grid">
+        <span>🧴 Produtos de limpeza</span>
+        <span>🧼 Produtos de higiene pessoal</span>
+        <span>🗑️ Sacos de lixo</span>
+        <span>🍽️ Itens de cozinha</span>
+        <span>🍴 Talheres</span>
+        <span>🛏️ Roupas de cama</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGRAS -->
+  <section class="secao-dupla bg-escuro">
+    <div class="coluna">
+      <h2>Regras da casa</h2>
+      <ul class="lista-simples">
+        <li>✅ Entregar o local limpo</li>
+        <li>✅ Colocar o lixo nas lixeiras</li>
+        <li>🚫 Proibido som automotivo</li>
+        <li>🚫 Proibido carros no gramado</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato">
+    <h2>Reserve sua data</h2>
+    <p>Entre em contato para verificar disponibilidade e valores.</p>
+    <a href="https://wa.me/5564992569876?text=Olá!%20Quero%20saber%20sobre%20a%20Estância%20Cachoeirinha" 
+       class="btn-whatsapp" target="_blank" rel="noopener">
+      💬 Agendar pelo WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2025 Estância Cachoeirinha - Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img id="imgLightbox" src="" alt="Foto ampliada" />
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
