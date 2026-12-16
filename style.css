@@ -28,11 +28,12 @@ h1, h2, h3 {
 
 /* HERO */
 .hero {
-  height: 100vh;
-  height: 100dvh;
-  /* Lembre-se de colocar a foto capa.jpg na pasta fotos */
-  background: url('fotos/capa.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  min-height: 100dvh;
+  /* Ajuste o "center" para "center 30%" se quiser mostrar mais a parte de cima da casa */
+  background: url('fotos/capa.jpg') center 30% / cover no-repeat;
   position: relative;
+  display: flex;
 }
 
 .hero-overlay {
